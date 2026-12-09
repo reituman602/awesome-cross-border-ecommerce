@@ -73,6 +73,7 @@ Essential compliance frameworks for non-resident founders accessing US payment r
 * [Free E-commerce ROAS & Breakeven Calculator](https://kuajingbase.com/en/toolkit/roas-calculator) - Web tool to compute allowable CPA, breakeven ad spend, and net margins.
 * [Cross-Border Tools Review](https://kuajingbase.com/en/tools-review) - In-depth editorial reviews of marketing SaaS, SEO software, and design tools.
 * [Exclusive E-commerce Deals & Credits](https://kuajingbase.com/en/deals) - Verified partner discounts for cloud hosting and marketing tools.
+* [Seller Tool Shed ROAS Calculator](https://sellertoolshed.com/roas-calculator/) - Compare ad spend and attributed revenue to calculate return on ad spend.
 
 ---
 
