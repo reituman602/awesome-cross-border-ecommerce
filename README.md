@@ -79,6 +79,7 @@ Essential compliance frameworks for non-resident founders accessing US payment r
 ## 📦 Fulfillment & Logistics
 
 * [Logistics Software & Fulfillment Directory](https://kuajingbase.com/en/tools-review/logistics) - Curated list of 3PL management software, tracking APIs, and dropshipping fulfillment networks.
+* [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) - Free calculator estimating annual EU packaging EPR registration costs by country for cross-border sellers shipping into Europe; no signup.
 
 ---
 
