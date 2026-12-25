@@ -71,6 +71,7 @@ Essential compliance frameworks for non-resident founders accessing US payment r
 ## 📊 Marketing & Analytics Tools
 
 * [Free E-commerce ROAS & Breakeven Calculator](https://kuajingbase.com/en/toolkit/roas-calculator) - Web tool to compute allowable CPA, breakeven ad spend, and net margins.
+* [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/) - Free tool to compute eBay final value fees by category (13.6% + $0.40 in most categories) and net payout per sale, no sign-up.
 * [Cross-Border Tools Review](https://kuajingbase.com/en/tools-review) - In-depth editorial reviews of marketing SaaS, SEO software, and design tools.
 * [Exclusive E-commerce Deals & Credits](https://kuajingbase.com/en/deals) - Verified partner discounts for cloud hosting and marketing tools.
 
