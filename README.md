@@ -71,6 +71,7 @@ Essential compliance frameworks for non-resident founders accessing US payment r
 ## 📊 Marketing & Analytics Tools
 
 * [Free E-commerce ROAS & Breakeven Calculator](https://kuajingbase.com/en/toolkit/roas-calculator) - Web tool to compute allowable CPA, breakeven ad spend, and net margins.
+* [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even per sale. No sign-up. Disclosure: I maintain this tool.
 * [Cross-Border Tools Review](https://kuajingbase.com/en/tools-review) - In-depth editorial reviews of marketing SaaS, SEO software, and design tools.
 * [Exclusive E-commerce Deals & Credits](https://kuajingbase.com/en/deals) - Verified partner discounts for cloud hosting and marketing tools.
 
