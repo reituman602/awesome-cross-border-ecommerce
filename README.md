@@ -71,6 +71,7 @@ Essential compliance frameworks for non-resident founders accessing US payment r
 ## 📊 Marketing & Analytics Tools
 
 * [Free E-commerce ROAS & Breakeven Calculator](https://kuajingbase.com/en/toolkit/roas-calculator) - Web tool to compute allowable CPA, breakeven ad spend, and net margins.
+* [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) - Free, no-sign-up calculator for Etsy sellers: listing, transaction, payment processing and Offsite Ads fees per sale, with profit, margin and break-even price.
 * [Cross-Border Tools Review](https://kuajingbase.com/en/tools-review) - In-depth editorial reviews of marketing SaaS, SEO software, and design tools.
 * [Exclusive E-commerce Deals & Credits](https://kuajingbase.com/en/deals) - Verified partner discounts for cloud hosting and marketing tools.
 
