@@ -43,6 +43,7 @@
 
 * [Stripe](https://stripe.com/) - Developer-first financial infrastructure supporting global credit card processing.
   * [Stripe International Setup & Risk Guide](https://kuajingbase.com/en/payment/stripe) - Non-resident entity onboarding and dispute prevention.
+  * [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - Free calculator for Stripe US fees including the international card (+1.5%) and currency conversion (+1%) add-ons cross-border sellers actually pay, plus ACH cap and reverse pricing; no signup.
 * [Wise Business](https://wise.com/) - Transparent mid-market FX rates and local account routing for multi-currency operations.
 * [Airwallex](https://www.airwallex.com/) - Financial platform offering multi-currency business accounts, corporate cards, and payment collection.
 * [PayPal Commercial](https://www.paypal.com/) - Globally recognized digital wallet checkout.
